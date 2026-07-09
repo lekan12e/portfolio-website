@@ -38,12 +38,12 @@ export const projects = [
     link: "https://inquisitive-marigold-0a59b5.netlify.app/",
   },
   {
-    title: "GPT-3",
+    title: "Lakes Flow",
     description:
-      "Built a GPT-3 landing page using react and tailwind for styling",
-    technologies: ["React", "Tailwind CSS"],
-    image: "/gpt-3.PNG",
-    link: "https://courageous-kashata-7f5a71.netlify.app/",
+      "Built a Ai Powered full stack project management application using Next.js for the frontend and Nest.js for the backend with Neon postgres database and Render for deployment ",
+    technologies: ["Next.js", "Nest.js", "Neon Postgres", "Render", "Netlify", "Redux", "Socket.io", "Groq API", "Cloudflare MCP"],
+    image: "/lakes-flo.png",
+    link: "https://lakes-flo.netlify.app/",
   },
   {
     title: "E-commerce",
@@ -56,7 +56,7 @@ export const projects = [
   {
     title: "Lakes Chat",
     description:
-      "Built a fullstact chat media app that allows users to send messages, emojis, use custom avatars and add other users on the application",
+      "Built a fullstack chat media app that allows users to send messages, emojis, use custom avatars and add other users on the application",
     technologies: ["Next.js", "Node.js", "Express", "MongoDB", "Socket.io"],
     image: "/Lakes-Chat.PNG",
     link: "https://lakeschat.netlify.app/",
@@ -99,5 +99,5 @@ export const projects = [
     technologies: ["React", "Tailwind CSS", "Netlify", ".Net", "Mongodb", "Render"],
     image: "/surv-records.png",
     link: "https://survrec.netlify.app/",
-  }
+  },
 ];
