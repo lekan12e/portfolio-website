@@ -21,6 +21,33 @@ export const navLinks = [
   },
 ];
 
+export const experience = [
+  {
+    company: "Dimension Data",
+    role: "Full Stack Engineer",
+    period: "Jun 2023 - Present",
+    summary:
+      "Joined as a Graduate Trainee. I led development of an internal web app that monitors assets across multiple client sites, with performance and trend charts, unit and integration tests, and documentation for the team.",
+    stack: ["React", "TypeScript", "Chart.js", "Recharts", "Cypress"],
+  },
+  {
+    company: "ONSTROD",
+    role: "Full Stack Engineer",
+    period: "2024 - 2025",
+    summary:
+      "Built the API and web app for a platform where students buy course materials from lecturers, with lecturer and admin dashboards, lecturer wallets and Paystack payments.",
+    stack: ["Next.js", "Node.js", "Express", "Prisma", "Paystack"],
+  },
+  {
+    company: "Xenial Tech",
+    role: "Frontend Engineer",
+    period: "",
+    summary:
+      "Built clean, responsive interfaces for a modern HR product, turning user requirements into intuitive screens.",
+    stack: ["Next.js", "TypeScript"],
+  },
+];
+
 export const projects = [
   {
     title: "LofaBiz (Kilanta)",

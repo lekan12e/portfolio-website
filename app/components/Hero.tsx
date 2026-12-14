@@ -49,7 +49,7 @@ const Hero = () => {
             <MotionWrapper
               direction="right"
               className="flex items-center space-x-3 font-semibold">
-              <h3 className="md:text-2xl text-lg text-zinc-500">{"I'm"} a</h3>
+              <h3 className="md:text-2xl text-lg text-zinc-500 whitespace-nowrap">{"I'm"} a</h3>
               <h3 className="md:text-5xl text-2xl text-gray-200 font-medium">
                 FULLSTACK DEVELOPER
               </h3>{" "}

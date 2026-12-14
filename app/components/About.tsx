@@ -1,83 +1,73 @@
 import MotionWrapper from "@/utils/MotionWrapper";
 import React from "react";
+import { experience } from "@/constants";
 
 const About = () => {
   return (
     <div
       id="about"
-      className="flex flex-col justify-center px-20 mt-20 mb-36 md:mb-0 pt-20 w-full font-mono gap-1">
+      className="flex flex-col justify-center px-6 md:px-20 mt-20 mb-36 md:mb-0 pt-20 w-full max-w-5xl mx-auto font-mono gap-1">
       <MotionWrapper>
         <h2 className="md:text-4xl text-center text-2xl font-bold text-white mb-5">
           About Me
         </h2>
       </MotionWrapper>
       <MotionWrapper>
-        {" "}
         <p className="mb-3 md:text-lg font-semibold text-zinc-400">
-          I am a <span className="text-cyan-300">fullstack developer</span> with
-          a{" "}
+          I am a <span className="text-cyan-300">full stack developer</span> in
+          Lagos with a{" "}
           <span className="text-cyan-300">
-            {" Bachelor's"} degree in Computer Science
+            Bachelor&apos;s degree in Computer Science
           </span>
-          . I love building and solving real-world problems with code. I’m
-          passionate about leveraging technology to improve user experiences and
-          streamline workflows. {"I'm"} also an avid learner, always exploring
-          new technologies and trends to stay ahead of the curve.
+          . I build web and mobile products end to end with React, Next.js,
+          Node.js and NestJS, including LofaBiz, a live point-of-sale app for
+          Nigerian shops, and Lakes Flow, a project management tool with a
+          built-in AI assistant.
         </p>
       </MotionWrapper>
+
       <MotionWrapper>
-        <p className="mb-3 md:text-lg font-semibold text-zinc-400">
-          I got my first hands-on experience as an intern at{" "}
-          <span className="text-cyan-300">Codeware</span> in Ikeja, Lagos, where
-          I created reports, participated in client meetings, and contributed to
-          team discussions. This experience laid the foundation for my journey
-          into tech.
-        </p>
+        <h2 className="md:text-4xl text-center text-2xl font-bold text-white mt-14 mb-10">
+          Experience
+        </h2>
       </MotionWrapper>
-      <MotionWrapper>
-        <p className="mb-3 md:text-lg font-semibold text-zinc-400">
-          Later, I joined <span className="text-cyan-300">Dimensions Data</span>{" "}
-          as a Graduate Trainee, where I worked closely with senior developers,
-          fixed bugs, and learned industry best practices through pair
-          programming and code reviews. I transitioned into a{" "}
-          <span className="text-cyan-300">
-            Client Managed Service / Technical Support
-          </span>{" "}
-          role, where I used monitoring tools to manage systems, troubleshoot
-          issues, and provide first- and second-line technical support across
-          networks and software.
-        </p>
-      </MotionWrapper>
-      <MotionWrapper>
-        <p className="mb-3 md:text-lg font-semibold text-zinc-400">
-          As a <span className="text-cyan-300">Frontend Engineer</span> at the
-          same company, I led the development of an internal asset monitoring
-          web app to track CC1 across client sites. I built dynamic UI
-          components with React.js, integrated charts using Chart.js and
-          Recharts, and applied solid state management practices. I collaborated
-          with network and support teams to deliver seamless UX, and ensured
-          quality with unit and integration testing using Cypress.
-        </p>
-      </MotionWrapper>
-      <MotionWrapper>
-        <p className="mb-3 md:text-lg font-semibold text-zinc-400">
-          I also worked as a{" "}
-          <span className="text-cyan-300">Frontend Engineer</span> at{" "}
-          <span className="text-cyan-300">Xenial Tech</span>, where I
-          contributed to building a modern HR solution using{" "}
-          <span className="text-cyan-300">Next.js</span> with{" "}
-          <span className="text-cyan-300">Typescrypt</span>. I focused on
-          developing clean, responsive UI components and transforming user
-          requirements into intuitive interfaces that enhanced the overall user
-          experience.
-        </p>
-      </MotionWrapper>
-      <MotionWrapper>
-        <p className="mb-3 md:text-lg font-semibold text-zinc-400">
-          Outside of coding, I enjoy playing video games, watching movies,
-          listening to music, and hitting the pitch for a good game of soccer.
-        </p>
-      </MotionWrapper>
+      <ol className="ml-2 border-l-2 border-slate-800">
+        {experience.map((job) => (
+          <li key={job.company} className="relative pl-6 md:pl-10 pb-10 last:pb-0">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[9px] top-2 h-4 w-4 rounded-full bg-cyan-300 ring-4 ring-cyan-300/20"
+            />
+            <MotionWrapper duration={0.5} delay={0.2}>
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+                <h3 className="text-xl md:text-2xl font-bold text-white">
+                  {job.company}
+                </h3>
+                {job.period && (
+                  <span className="rounded-full border border-cyan-300/40 px-3 py-1 text-xs text-cyan-300 whitespace-nowrap">
+                    {job.period}
+                  </span>
+                )}
+              </div>
+              <p className="mt-1 md:text-lg font-semibold text-cyan-300">
+                {job.role}
+              </p>
+              <p className="mt-3 text-sm md:text-base text-zinc-400">
+                {job.summary}
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {job.stack.map((tech) => (
+                  <li
+                    key={tech}
+                    className="rounded-md bg-slate-900 px-3 py-1 text-xs text-zinc-200">
+                    {tech}
+                  </li>
+                ))}
+              </ul>
+            </MotionWrapper>
+          </li>
+        ))}
+      </ol>
     </div>
   );
 };

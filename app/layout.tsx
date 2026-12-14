@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Olalekan's Portfolio",
-  description: "lekan's portfolio website",
+  title: "Nosirudeen (Olalekan) Oyeniran | Full Stack Developer",
+  description:
+    "Full stack developer in Lagos building web and mobile products with React, Next.js and NestJS.",
 };
 
 export default function RootLayout({
