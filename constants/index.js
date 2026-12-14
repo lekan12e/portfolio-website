@@ -23,35 +23,36 @@ export const navLinks = [
 
 export const projects = [
   {
-    title: "Hulu Clone",
+    title: "LofaBiz (Kilanta)",
     description:
-      "Built a Hulu clone based on the original using tmdb api to render movies based on search and other tab options",
-    technologies: ["React", "Redux", "Tailwind CSS", "Netlify", "tmdb API"],
-    image: "/hulu-clone.PNG",
-    link: "https://lake-hulu.netlify.app/",
+      "A point-of-sale and stock app for Nigerian shops, with a web app, API, Android app and Windows desktop app. Sales keep working offline and sync later, with credit tracking, PDF receipts, per-staff permissions and profit reports.",
+    technologies: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "React Native", "Expo", "Electron", "TypeScript"],
+    image: "/lofabiz.png",
+    link: "https://www.lofabiz.com/",
   },
   {
-    title: "HooBank Landing Page",
-    description: "Built a bank landing page using React and Tailwind CSS",
-    technologies: ["React", "Tailwind CSS"],
-    image: "/Bank-landing-page.PNG",
-    link: "https://inquisitive-marigold-0a59b5.netlify.app/",
+    title: "Scholaro - School Management SaaS",
+    description:
+      "A multi-tenant platform for Nigerian schools covering admissions, attendance, results, computer-based tests, fees with Paystack, and parent and student portals. Each school's data is isolated with PostgreSQL row-level security.",
+    technologies: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "TypeScript", "Redux Toolkit", "Paystack"],
+    image: "/scholaro.png",
+    status: "In development, private code",
   },
   {
     title: "Lakes Flow",
     description:
-      "Built a Ai Powered full stack project management application using Next.js for the frontend and Nest.js for the backend with Neon postgres database and Render for deployment ",
-    technologies: ["Next.js", "Nest.js", "Neon Postgres", "Render", "Netlify", "Redux", "Socket.io", "Groq API", "Cloudflare MCP"],
+      "An AI-assisted project management app with organisations, projects, sprints, task approvals and real-time team channels. A built-in assistant answers questions about tasks, sprints and team workload from your project data.",
+    technologies: ["Next.js", "NestJS", "Neon Postgres", "Prisma", "Socket.io", "Groq API", "Redux"],
     image: "/lakes-flo.png",
     link: "https://lakes-flo.netlify.app/",
   },
   {
-    title: "E-commerce",
+    title: "Survey Records Dashboard",
     description:
-      "Built a full stack e-commerce application using React Next.js for the frontend and Node.js with Express for the backend",
-    technologies: ["Next.js", "Redux", "Node.js", "Express", "MongoDB"],
-    image: "/cloth-store.PNG",
-    link: "https://lakes-store.netlify.app/",
+      "A records system where land surveyors track the projects in their pipeline, built on an ASP.NET Core Web API with cookie-based authentication and MongoDB.",
+    technologies: ["Next.js", "ASP.NET Core", "C#", "MongoDB", "Tailwind CSS"],
+    image: "/surv-records.png",
+    link: "https://survrec.netlify.app/",
   },
   {
     title: "Lakes Chat",
@@ -60,44 +61,5 @@ export const projects = [
     technologies: ["Next.js", "Node.js", "Express", "MongoDB", "Socket.io"],
     image: "/Lakes-Chat.PNG",
     link: "https://lakeschat.netlify.app/",
-  },
-  {
-    title: "Youtube Clone",
-    description:
-      "Built a Youtube clone where you can search for videos, channel and playlists using the Youtube API",
-    technologies: ["React", "Netlify", "Youtube API"],
-    image: "/YT-clone.PNG",
-    link: "https://lakestube.netlify.app/",
-  },
-  {
-    title: "Restaurant Landing Page",
-    description:
-      "Built a restaurant landing page using React and Tailwind CSS where you can view all informations about the menu and the chef at the restaurant",
-    technologies: ["React", "Tailwind CSS", "Netlify"],
-    image: "/resturant.PNG",
-    link: "https://subtle-wisp-acfac5.netlify.app/",
-  },
-  {
-    title: "Old Barrel Wine Store",
-    description:
-      "Built a wine store landing page using React and Tailwind CSS where you can add wines to your cart, view wine details and make a purchases",
-    technologies: ["React", "Tailwind CSS", "Netlify", "Redux"],
-    image: "/wine-store.PNG",
-    link: "https://oldbarrel.netlify.app/",
-  },
-  {
-    title: "Oshey Dubia Iphone Store",
-    description:
-      "Built a landing page for a phone store using where you can view all the phones available at the store, and make pucheses",
-    technologies: ["React", "Tailwind CSS", "Netlify"],
-    image: "/oshey-dubia.PNG",
-    link: "https://osheydubia.netlify.app/",
-  },
-  {
-    title: "Survey Records Dashboard",
-    description: "Built a fullstack application learning .Net to create a system where surveyours can record the projects they have in the pipeline.",
-    technologies: ["React", "Tailwind CSS", "Netlify", ".Net", "Mongodb", "Render"],
-    image: "/surv-records.png",
-    link: "https://survrec.netlify.app/",
   },
 ];

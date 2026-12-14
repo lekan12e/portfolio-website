@@ -17,6 +17,7 @@ const Projects = () => {
             description={project.description}
             technologies={project.technologies}
             link={project.link}
+            status={project.status}
             image={project.image}
           />
         </MotionWrapper>
